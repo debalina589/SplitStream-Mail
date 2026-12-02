@@ -1,0 +1,147 @@
+/* SplitStream Mail Design Tokens (Light & Dark) */
+
+:root {
+  /* Surfaces & Layout */
+  --bg: #F7F9FC;
+  --surface: #FFFFFF;
+  --surface-2: #EEF2F6;
+  --border: #CFD9E3;
+  --text: #101828;
+  --muted: #475569;
+
+  /* Primary Brand (Calm Blue ~#2557D6) */
+  --primary: #2557D6;
+  --primary-hover: #1C46B0;
+  --primary-solid: #2557D6;
+
+  /* Semantic Statuses */
+  --spam: #BA1A1A;
+  --spam-bg: #FDF2F2;
+  --notspam: #1B6E32;
+  --notspam-bg: #F0FDF4;
+  --warning: #8A5300;
+  --warning-bg: #FFF8ED;
+  --info: #0A6C74;
+  --info-bg: #F0FDFA;
+
+  /* Accessibility & Elevation */
+  --focus-ring: #2557D6;
+  --shadow: 0 1px 3px 0 rgb(16 24 40 / 0.08), 0 1px 2px -1px rgb(16 24 40 / 0.08);
+  --radius: 10px;
+
+  /* Typography */
+  --font-ui: "Noto Sans", "Noto Sans Bengali", "Noto Sans Devanagari", system-ui, sans-serif;
+
+  /* Compatibility Aliases */
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-spam: var(--spam);
+  --color-spam-bg: var(--spam-bg);
+  --color-notspam: var(--notspam);
+  --color-notspam-bg: var(--notspam-bg);
+  --color-warn: var(--warning);
+  --color-warn-bg: var(--warning-bg);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+}
+
+/* System dark preference when not explicitly set to light */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F1419;
+    --surface: #18202A;
+    --surface-2: #222B36;
+    --border: #334155;
+    --text: #E6EDF5;
+    --muted: #9EAFC1;
+
+    --primary: #6C9BFF;
+    --primary-hover: #8BB0FF;
+    --primary-solid: #2E5EDB;
+
+    --spam: #FF8C8C;
+    --spam-bg: #361517;
+    --notspam: #56C878;
+    --notspam-bg: #122E1A;
+    --warning: #F7B955;
+    --warning-bg: #342308;
+    --info: #4CD7D0;
+    --info-bg: #0F2C2F;
+
+    --focus-ring: #6C9BFF;
+    --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+
+    --color-bg: var(--bg);
+    --color-surface: var(--surface);
+    --color-surface-2: var(--surface-2);
+    --color-border: var(--border);
+    --color-text: var(--text);
+    --color-muted: var(--muted);
+    --color-primary: var(--primary);
+    --color-primary-hover: var(--primary-hover);
+    --color-spam: var(--spam);
+    --color-spam-bg: var(--spam-bg);
+    --color-notspam: var(--notspam);
+    --color-notspam-bg: var(--notspam-bg);
+    --color-warn: var(--warning);
+    --color-warn-bg: var(--warning-bg);
+    --color-warning: var(--warning);
+    --color-warning-bg: var(--warning-bg);
+    --color-info: var(--info);
+    --color-info-bg: var(--info-bg);
+  }
+}
+
+/* Explicit Dark Theme */
+[data-theme="dark"],
+.dark {
+  --bg: #0F1419;
+  --surface: #18202A;
+  --surface-2: #222B36;
+  --border: #334155;
+  --text: #E6EDF5;
+  --muted: #9EAFC1;
+
+  --primary: #6C9BFF;
+  --primary-hover: #8BB0FF;
+  --primary-solid: #2E5EDB;
+
+  --spam: #FF8C8C;
+  --spam-bg: #361517;
+  --notspam: #56C878;
+  --notspam-bg: #122E1A;
+  --warning: #F7B955;
+  --warning-bg: #342308;
+  --info: #4CD7D0;
+  --info-bg: #0F2C2F;
+
+  --focus-ring: #6C9BFF;
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-spam: var(--spam);
+  --color-spam-bg: var(--spam-bg);
+  --color-notspam: var(--notspam);
+  --color-notspam-bg: var(--notspam-bg);
+  --color-warn: var(--warning);
+  --color-warn-bg: var(--warning-bg);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+}

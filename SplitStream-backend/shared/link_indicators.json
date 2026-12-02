@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "indicators": [
+    { "id": "ip_host", "severity": "high", "description": "Host is an IP address (IPv4, IPv6, decimal, hex, or octal)" },
+    { "id": "userinfo_in_url", "severity": "high", "description": "URL includes userinfo (user@host) hiding the destination" },
+    { "id": "curated_warning_list", "severity": "high", "description": "Host or suffix appears in curated warning list" },
+    { "id": "unusual_encoding", "severity": "medium", "description": "High ratio of percent-encoding, encoded @/dots, mixed-script host, or punycode" },
+    { "id": "display_mismatch", "severity": "medium", "description": "Anchor text displays a different domain than target href" },
+    { "id": "url_shortener", "severity": "low", "description": "Domain belongs to a known URL shortener service" },
+    { "id": "nonstandard_port", "severity": "low", "description": "Port is specified and not 80 or 443" },
+    { "id": "many_subdomains", "severity": "low", "description": "Four or more subdomain labels before registered domain" },
+    { "id": "malformed_url", "severity": "low", "description": "URL could not be parsed according to standard URI specifications" }
+  ],
+  "url_shorteners": [
+    "bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "is.gd", "buff.ly",
+    "adf.ly", "bit.do", "cutt.ly", "shorturl.at", "tiny.cc", "rb.gy"
+  ],
+  "curated_warning_list": [
+    "evil.example", "phishing-bank.test", "malicious-site.test", "fake-login.test",
+    "account-update-security.test", "verify-credentials-now.test"
+  ]
+}

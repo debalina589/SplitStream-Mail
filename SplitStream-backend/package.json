@@ -1,0 +1,45 @@
+{
+  "name": "splitstream-backend-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SplitStream Mail Backend Express API",
+  "main": "api/src/server.js",
+  "scripts": {
+    "start": "node api/src/server.js",
+    "dev": "node ./api/node_modules/nodemon/bin/nodemon.js api/src/server.js",
+    "test": "node --experimental-vm-modules ./api/node_modules/jest/bin/jest.js --runInBand --detectOpenHandles --forceExit --config api/jest.config.js",
+    "test:coverage": "node --experimental-vm-modules ./api/node_modules/jest/bin/jest.js --coverage --runInBand --forceExit --config api/jest.config.js",
+    "seed": "node api/scripts/seed-users.js",
+    "lint": "eslint api/src"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "argon2": "^0.41.1",
+    "connect-mongo": "^5.1.0",
+    "cookie-parser": "^1.4.7",
+    "csrf-csrf": "^3.0.8",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "express-session": "^1.18.1",
+    "googleapis": "^144.0.0",
+    "helmet": "^8.0.0",
+    "html-to-text": "^9.0.5",
+    "mailparser": "^3.7.1",
+    "mongoose": "^8.8.1",
+    "multer": "^1.4.5-lts.1",
+    "pino": "^9.5.0",
+    "pino-http": "^10.3.0",
+    "uuid": "^11.0.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.1.2",
+    "nodemon": "^3.1.7",
+    "prettier": "^3.3.3",
+    "supertest": "^7.0.0"
+  }
+}
